@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Experience Portfolio</title>
+  <meta name="description" content="Мои проекты целиком: идея, путь, ошибки, решения и проверенные результаты.">
+  <meta name="theme-color" content="#11161d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="data/projects.js" defer blocking="render"></script>
+  <script src="assets/app.js" defer blocking="render"></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Перейти к проектам</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-labelledby="brand-title">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#202733"/><path d="M7 22l7-6 5 3 6-9" fill="none" stroke="#edeff3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="10" r="2.6" fill="#edeff3"/></svg>
+        <span id="brand-title">Experience Portfolio</span>
+      </a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="#journey">Путь</a>
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Навыки</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 class="hero-title" id="hero-title">Experience Portfolio</h1>
+      <p class="hero-lead" id="hero-lead"></p>
+    </section>
+
+    <section class="journey wrap" id="journey" aria-labelledby="journey-title">
+      <div class="section-head">
+        <h2 id="journey-title">Путь</h2>
+        <p class="section-note" id="journey-note"></p>
+      </div>
+      <ol class="line" id="line"></ol>
+      <div class="step-detail" id="step-detail" aria-live="polite"></div>
+    </section>
+
+    <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Проекты</h2>
+        <p class="section-note" id="projects-note"></p>
+      </div>
+      <div class="finder">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span class="sr-only">Поиск по проектам</span>
+          <input id="search" type="search" placeholder="Найти проект: название, технология, идея" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="more-row"><button class="btn btn-ghost" type="button" id="more" hidden>Показать ещё</button></div>
+      <div class="empty" id="empty" hidden>
+        <p>Под эти фильтры проектов пока нет.</p>
+        <button class="btn btn-ghost" type="button" id="reset-filters">Сбросить фильтры</button>
+      </div>
+    </section>
+
+    <section class="skills wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 id="skills-title">Что я освоил</h2>
+        <p class="section-note">Новое для меня — по дням</p>
+      </div>
+      <ol class="skill-days" id="skill-days"></ol>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p id="updated"></p>
+  </footer>
+
+  <dialog class="story" id="story" aria-labelledby="story-title">
+    <div class="story-scroll" id="story-scroll"></div>
+  </dialog>
+
+  <div class="fallback" id="no-data" hidden>
+    <p>Нет данных портфолио. Открой папку Experience_Portfolio в терминале и выполни <code>node tools/build.mjs</code> — команда создаст файл site/data/projects.js.</p>
+  </div>
+  <noscript><div class="fallback"><p>Чтобы увидеть портфолио, включи JavaScript.</p></div></noscript>
+</body>
+</html>

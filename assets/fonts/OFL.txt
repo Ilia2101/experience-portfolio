@@ -1,0 +1,6 @@
+Шрифт Geologica (Google Fonts) распространяется по лицензии SIL Open Font License 1.1.
+Авторы шрифта и полный текст лицензии: https://fonts.google.com/specimen/Geologica/license
+Полный текст лицензии OFL 1.1: https://openfontlicense.org
+
+Файлы geologica-cyrillic.woff2 и geologica-latin.woff2 — подмножества шрифта
+(кириллица и латиница) без изменений; сведения о лицензии записаны и внутри самих файлов.

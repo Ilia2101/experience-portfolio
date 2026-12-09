@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENTIENT — Digital Eye</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; cursor: default; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+</style>
+</head>
+<body>
+<canvas id="sentient"></canvas>
+<script src="shaders/shaders.js"></script>
+<script src="js/sentient.js"></script>
+<script>
+  window.addEventListener('load', function () { window.SENTIENT.start(); });
+</script>
+</body>
+</html>
